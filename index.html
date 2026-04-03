@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoStyle - Voitures Modernes</title>
+    <meta name="description" content="Site simple et moderne présentant des voitures d'exception">
+
+  
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components/card.css">
+    <link rel="stylesheet" href="css/components/button.css">
+    <link rel="stylesheet" href="css/components/banner.css">
+    <link rel="stylesheet" href="css/components/avatar.css">
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+
+   
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <h1 class="text-2xl font-bold text-gray-800">
+                    <span class="text-blue-600">Auto</span>Style
+                </h1>
+
+                <nav class="flex space-x-6">
+                    <a href="#" class="nav-link text-gray-600 hover:text-blue-600">Accueil</a>
+                    <a href="#vehicules" class="nav-link text-gray-600 hover:text-blue-600">Véhicules</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-blue-600">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+   
+    <section class="bg-gradient-to-r from-blue-50 to-gray-50 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                Découvrez l'excellence automobile
+            </h2>
+            <p class="text-gray-600 mb-6">
+                Des véhicules modernes alliant performance, design et innovation
+            </p>
+            <a href="#vehicules" class="btn-primary text-white px-6 py-3 rounded-lg">
+                Voir les modèles
+            </a>
+        </div>
+    </section>
+
+    <
+    <main class="container mx-auto px-4 py-12" id="vehicules">
+
+        <h2 class="text-3xl font-bold text-center mb-10">Nos Véhicules</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="car-card bg-white shadow-md">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600" class="car-image">
+                <div class="p-4">
+                    <h3 class="text-xl font-bold">Sport GT 2024</h3>
+                    <p class="text-gray-600">Voiture sportive haut de gamme</p>
+                    <p class="text-blue-600 font-bold mt-2">89 900€</p>
+                    <button class="w-full mt-4 bg-gray-100 py-2 rounded">Voir les détails</button>
+                </div>
+            </div>
+
+         
+            <div class="car-card bg-white shadow-md">
+                <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600" class="car-image">
+                <div class="p-4">
+                    <h3 class="text-xl font-bold">Luxury SUV</h3>
+                    <p class="text-gray-600">SUV premium et confortable</p>
+                    <p class="text-blue-600 font-bold mt-2">112 500€</p>
+                    <button class="w-full mt-4 bg-gray-100 py-2 rounded">Voir les détails</button>
+                </div>
+            </div>
+
+            
+            <div class="car-card bg-white shadow-md">
+                <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600" class="car-image">
+                <div class="p-4">
+                    <h3 class="text-xl font-bold">E-Power Electric</h3>
+                    <p class="text-gray-600">Voiture 100% électrique</p>
+                    <p class="text-blue-600 font-bold mt-2">65 800€</p>
+                    <button class="w-full mt-4 bg-gray-100 py-2 rounded">Voir les détails</button>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    
+    <section id="contact" class="py-12">
+        <div class="container mx-auto px-4 max-w-xl">
+            <h2 class="text-2xl font-bold text-center mb-6">Contact</h2>
+
+            <form class="space-y-4">
+                <input type="text" placeholder="Nom" class="w-full p-3 border rounded">
+                <input type="email" placeholder="Email" class="w-full p-3 border rounded">
+                <textarea placeholder="Message" class="w-full p-3 border rounded"></textarea>
+                <button class="btn-primary text-white w-full py-3 rounded">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>© 2024 AutoStyle</p>
+    </footer>
+
+</body>
+</html>
